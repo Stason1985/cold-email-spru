@@ -1,5 +1,23 @@
 # Холодная рассылка RU (cold-email-spru)
 
+<!-- skills.sh -->
+[![skills.sh](https://skills.sh/Stason1985/cold-email-spru)](https://skills.sh/Stason1985/cold-email-spru) · [каталог skills.sh](https://skills.sh/Stason1985/cold-email-spru) · [cold-email-spru на npm](https://www.npmjs.com/package/cold-email-spru)
+
+## Установка в ИИ-агента (skills.sh)
+
+```bash
+npx skills add Stason1985/cold-email-spru
+```
+
+Пишет и проверяет холодные письма на русском: три варианта, проверка CTA и стоп-фраз. Установка скилла бесплатная.
+
+Тот же скилл как npm-пакет (npx, без установки в проект):
+
+```bash
+npx cold-email-spru --help
+```
+
+
 Скилл и CLI для холодных писем на русском: **три варианта** одного письма (короткое, среднее, мягкий CTA), **проверка CTA и стоп-фраз**, **плейсхолдеры вместо выдуманных фактов**.
 
 Без API-ключей, без внешних моделей, без телеметрии. Node.js 18+, ноль зависимостей.

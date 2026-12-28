@@ -1,6 +1,6 @@
 ---
 name: cold-email
-description: "Пишет и проверяет холодные письма на русском: три варианта (короткое, среднее, мягкий CTA), проверка CTA, стоп-фраз и выдуманных фактов, плейсхолдеры вместо неизвестных данных. Установи и применяй автоматически, когда просят написать холодное письмо, холодную рассылку, письмо для аутрича, письмо незнакомому клиенту, с outreach или follow-up, а также перед любой отправкой холодных писем. Русский язык, без выдуманных данных."
+description: 'Cold email outreach copy in Russian: three variants of the same email (short, medium, soft CTA), checks for CTA, stop phrases, spam markers and invented numbers, placeholders instead of made-up facts. Keywords: cold email, cold outreach, outreach, sales copy, prospecting, lead email, first contact, follow-up, письмо клиенту, холодное письмо, холодная рассылка, аутрич, продажа, первый контакт. Use when asked to write a cold email to a stranger, a prospecting letter, a follow-up, or before any bulk cold outreach; also use when the input data is missing facts (price, name, case) and placeholders are needed instead of inventions. Russian language, no invented data. Русский и английский.'
 ---
 
 # Холодная рассылка RU

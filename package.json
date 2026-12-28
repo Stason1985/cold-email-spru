@@ -1,6 +1,6 @@
 {
   "name": "cold-email-spru",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Cold email outreach for AI agents: sales prospecting emails with variants, CTA check, stop-phrase guard.",
   "license": "MIT",
   "type": "commonjs",
@@ -23,13 +23,22 @@
   ],
   "keywords": [
     "cold-email",
-    "email",
+    "cold email",
+    "cold outreach",
     "outreach",
-    "продажи",
-    "холодные-письма",
-    "russian",
+    "sales copy",
+    "prospecting",
+    "lead generation",
+    "email",
+    "follow-up",
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cursor",
     "mcp",
-    "model-context-protocol"
+    "russian",
+    "холодные письма",
+    "аутрич"
   ],
   "scripts": {
     "test": "node test/run.js"
@@ -42,5 +51,6 @@
     "type": "git",
     "url": "git+https://github.com/Stason1985/cold-email-spru.git"
   },
-  "mcpName": "io.github.Stason1985/cold-email-spru"
+  "mcpName": "io.github.Stason1985/cold-email-spru",
+  "author": "Spru <szhmi@pm.me>"
 }

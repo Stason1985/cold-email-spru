@@ -1,5 +1,23 @@
 # Cold Email RU (cold-email-spru)
 
+<!-- skills.sh -->
+[![skills.sh](https://skills.sh/Stason1985/cold-email-spru)](https://skills.sh/Stason1985/cold-email-spru) · [skills.sh listing](https://skills.sh/Stason1985/cold-email-spru) · [cold-email-spru on npm](https://www.npmjs.com/package/cold-email-spru)
+
+## Install into an AI agent (skills.sh)
+
+```bash
+npx skills add Stason1985/cold-email-spru
+```
+
+Пишет и проверяет холодные письма на русском: три варианта, проверка CTA и стоп-фраз. Installing the skill is free.
+
+The same skill as an npm package (npx, nothing to install in your project):
+
+```bash
+npx cold-email-spru --help
+```
+
+
 A skill and CLI for cold outreach emails in Russian: **three variants** of the same email (short, medium, soft CTA), **CTA and stop-phrase checks**, and **placeholders instead of invented facts**.
 
 No API keys, no external models, no telemetry. Node.js 18+, zero dependencies.
