@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/cold-email-spru",
+  "description": "Готовит холодные письма на русском: три варианта (короткое, среднее, мягкий CTA), проверяет CTA и стоп-фразы, подставляет плейсхолдеры вместо выдуманных фактов.",
+  "version": "0.1.0",
+  "title": "Холодная рассылка RU / Cold Email RU",
+  "websiteUrl": "https://optimizator.spru.site/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/cold-email/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Stason1985/cold-email-spru",
+    "source": "github"
+  },
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "pricing": {
+        "one_time": "150 ₽ за пакет: 100 писем и 100 проверок"
+      },
+      "tools": [
+        "cold_email_generate",
+        "cold_email_check"
+      ],
+      "language": "ru",
+      "install": "npm i cold-email-spru"
+    }
+  }
+}
