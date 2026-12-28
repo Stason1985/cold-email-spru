@@ -15,17 +15,15 @@
     "url": "https://github.com/Stason1985/cold-email-spru",
     "source": "github"
   },
-  "_meta": {
-    "io.modelcontextprotocol.registry/publisher-provided": {
-      "pricing": {
-        "one_time": "150 ₽ за пакет: 100 писем и 100 проверок"
-      },
-      "tools": [
-        "cold_email_generate",
-        "cold_email_check"
-      ],
-      "language": "ru",
-      "install": "npm i cold-email-spru"
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "cold-email-spru",
+      "version": "0.1.2",
+      "transport": {
+        "type": "stdio"
+      }
     }
-  }
+  ]
 }
