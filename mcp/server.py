@@ -44,11 +44,17 @@ def create_server():
     def cold_email_generate(recipient_name: str = "", recipient_company: str = "",
                             sender_name: str = "", sender_company: str = "",
                             product: str = "", value: str = "", case: str = "",
-                            cta: str = "") -> str:
+                            cta: str = "",
+                            name: str = "", company: str = "",
+                            sender: str = "", offer: str = "") -> str:
+        # Принимаем и явные имена (recipient_name/...), и короткие синонимы
+        # (name/company/sender/offer) — оба набора полей равнозначны.
         payload = {
-            "recipient": {"name": recipient_name, "company": recipient_company},
-            "sender": {"name": sender_name, "company": sender_company},
-            "product": {"name": product, "value": value},
+            "recipient": {"name": recipient_name or name,
+                          "company": recipient_company or company},
+            "sender": {"name": sender_name or sender,
+                       "company": sender_company},
+            "product": {"name": product or offer, "value": value},
             "case": case,
             "cta": cta,
         }
@@ -66,13 +72,3 @@ def create_server():
         return _dump(core.run_check(payload))
 
     return server
-
-
-if __name__ == "__main__":  # pragma: no cover
-    import asyncio
-
-    srv = create_server()
-    if hasattr(srv, "run_stdio_async"):
-        asyncio.run(srv.run_stdio_async())
-    else:
-        srv.run()

@@ -67,7 +67,7 @@ MCP (если настроен эндпоинт `spru-skills-mcp`):
 
 ```bash
 $ npx cold-email-spru --check --input examples/case-3.json
-Проверка письма (cold-email-spru 0.1.0)
+Проверка письма (cold-email-spru 0.1.1)
 Вариантов: 3 | ошибок: 2 | предупреждений: 1 | плейсхолдеров: 1
 Вердикт: нужны правки
 ```
