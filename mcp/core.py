@@ -11,7 +11,7 @@ import os
 import re
 from typing import Any, Dict, List, Tuple
 
-VERSION = "0.1.2"
+VERSION = "0.1.3"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(HERE, "templates.json"), encoding="utf-8") as fh:
