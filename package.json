@@ -1,7 +1,7 @@
 {
   "name": "cold-email-spru",
-  "version": "0.1.3",
-  "description": "Холодные письма на русском: три варианта (короткое, среднее, мягкий CTA), проверка CTA и стоп-фраз, плейсхолдеры вместо выдуманных фактов.",
+  "version": "0.1.4",
+  "description": "Cold email outreach for AI agents: sales prospecting emails with variants, CTA check, stop-phrase guard.",
   "license": "MIT",
   "type": "commonjs",
   "bin": {
