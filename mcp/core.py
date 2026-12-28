@@ -11,7 +11,7 @@ import os
 import re
 from typing import Any, Dict, List, Tuple
 
-VERSION = "0.1.1"
+VERSION = "0.1.2"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(HERE, "templates.json"), encoding="utf-8") as fh:
@@ -173,7 +173,7 @@ def check_cta(cta: str) -> List[Dict[str, Any]]:
     return issues
 
 
-def check_stop_phrases(text: str) -> List[Dict[str, Any]]:
+def check_stop_phrases(text: str, cta: str = "") -> List[Dict[str, Any]]:
     """Ищет стоп-фразы и спам-маркеры в готовом тексте."""
     issues: List[Dict[str, Any]] = []
     low = (text or "").lower()
@@ -186,6 +186,8 @@ def check_stop_phrases(text: str) -> List[Dict[str, Any]]:
             issues.append({"level": "error", "code": "stop_phrase",
                            "message": f"Стоп-фраза «{phrase}» — уберите или переформулируйте"})
     clean_text = re.sub(r"\[УТОЧНИТЬ[^\]]*\]", "", text or "")
+    for kw in re.findall(r"[А-ЯЁA-Z]{%d,}" % MAX_CAPS_WORD, cta or ""):
+        clean_text = clean_text.replace(kw, "")
     for word in re.findall(r"[А-ЯЁA-Z]{%d,}" % MAX_CAPS_WORD, clean_text):
         issues.append({"level": "warn", "code": "caps",
                        "message": f"Слово капсом «{word}» — замените на обычный регистр"})
@@ -246,7 +248,7 @@ def generate_all(payload: Dict[str, Any]) -> Dict[str, Any]:
         full = v["subject"] + "\n" + v["body"]
         v["issues"] = (
             check_cta(values["cta"])
-            + check_stop_phrases(full)
+            + check_stop_phrases(full, values["cta"])
             + check_invented_facts(full, payload)
             + check_body_length(v["body"], v["variant"])
         )
