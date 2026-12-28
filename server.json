@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Stason1985/cold-email-spru",
-  "description": "Cold email outreach: sales prospecting emails with variants, CTA check, stop-phrase guard.",
+  "description": "Cold email outreach: 3 variants, CTA and stop-phrase check, no invented facts.",
   "version": "0.1.6",
-  "title": "Cold Email — sales outreach emails with CTA check",
+  "title": "Cold Email — outreach copy with CTA check",
   "websiteUrl": "https://optimizator.spru.site/",
   "remotes": [
     {
